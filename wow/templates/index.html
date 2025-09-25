@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WoW Item Checker</title>
+</head>
+<body>
+    <h1>Consulta precios de WoW</h1>
+    <form method="post">
+        <input type="text" name="item" placeholder="Nombre del item">
+        <button type="submit">Consultar</button>
+    </form>
+
+    {% if price %}
+        <p>Precio de {{ item_name }}: {{ price }}</p>
+        <p>Recomendación: {{ recommendation }}</p>
+    {% endif %}
+</body>
+</html>
